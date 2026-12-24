@@ -1,0 +1,1 @@
+Streams Apache error logs from a file argument with line-buffered I/O, buckets errors alongside battery drain samples, and outputs a unified diff.
